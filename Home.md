@@ -1,2 +1,2 @@
 # String Extension And Debug
-![Unity color Debug](DebugLog.PNG)
+![Unity color Debug](Images/DebugLog.PNG)

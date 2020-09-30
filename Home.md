@@ -1,1 +1,1 @@
-Welcome to the String Extension And Debug wiki!
+# String Extension And Debug
